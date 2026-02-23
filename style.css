@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background-color: #ecf3ef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: #1f2937;
+  color: #ffffff;
+  padding: 40px;
+  width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+h1 span {
+  color: #4adf86;
+}
+
+p {
+  margin: 10px 0 25px;
+  color: #d5d4d8;
+}
+
+button {
+  background-color: #10b981;
+  border: none;
+  color: #ffffff;
+  padding: 12px 18px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0ea371;
+}
+
+.divider {
+  height: 1px;
+  background-color: #2f3e53;
+  margin: 30px 0;
+}
+
+.passwords {
+  display: flex;
+  gap: 15px;
+}
+
+.password-box {
+  background-color: #273549;
+  color: #55f991;
+  padding: 12px;
+  width: 100%;
+  text-align: center;
+  border-radius: 6px;
+  font-size: 14px;
+  min-height: 42px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.password-box:hover {
+  background-color: #2f3e53;
+}
+
+.hint {
+  margin-top: 15px;
+  font-size: 13px;
+  text-align: center;
+  color: #9ca3af;
+}
